@@ -1,0 +1,5 @@
+ms-ceintl.vscode-language-pack-zh-hans
+ms-python.python
+esbenp.prettier-vscode
+dbaeumer.vscode-eslint
+eamodio.gitlens
