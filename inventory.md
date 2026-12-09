@@ -81,3 +81,7 @@ ms-python.vscode-python-envs 1.46.0
 - `~/scripts` and `~/bin` were absent. `~/Library/Services` contains `Claude - ask.workflow`, `Claude - codeHere.workflow`, and `Claude - send.workflow`.
 - macOS Shortcuts exists; `shortcuts list` could not communicate with its helper application.
 - `gh` was not installed at inventory time.
+
+## Saved installer files
+
+The Downloads folder snapshot and guidance are in `AI-APPS.md`. The only AI-app installer found there was `Claude.dmg` (391 MB); the other files were Homebrew packages and an unidentified `uuyc_4.50.0.pkg`. Large installer binaries are intentionally not uploaded; use the official vendor download pages.

@@ -22,6 +22,8 @@ If `code` is not found, open VS Code, press Command+Shift+P, and run **Shell Com
 
 The Brewfile contains the requested baseline set. DaVinci Resolve, Typora, and Docker were marked optional and are excluded. `inventory.md` records the current computer separately.
 
+For the AI apps' official download pages and the installer files found locally, see `AI-APPS.md`. For an AI that has local computer access, `INSTALL-PROMPT.md` provides a check-first, install-missing-only setup prompt.
+
 ## Python automation
 
 Use a virtual environment rather than changing system Python:
